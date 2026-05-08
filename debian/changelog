@@ -1,4 +1,4 @@
-deepin-music (7.0.56) unstable; urgency=medium
+deepin-music (7.0.57) unstable; urgency=medium
 
   * fix(ui): simplify titlebar responsive logic and make about dialog modal
 
